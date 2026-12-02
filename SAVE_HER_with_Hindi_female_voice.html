@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f2d">
+<title>SAVE HER | Save a Girl, Save the Future</title>
+<style>
+:root{--bg:#100b20;--panel:#1d1534;--panel2:#281b43;--pink:#ff75b8;--pink2:#ffb4d8;--gold:#ffd98b;--text:#fff8fc;--muted:#d4c7df;--green:#8de2b2;--line:#49345f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#44214f 0,transparent 32%),radial-gradient(circle at 90% 85%,#38204d 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(980px,92%);margin:auto;padding:24px 0 56px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}.brand{font-weight:900;letter-spacing:2px;color:var(--pink2)}.sound{border:1px solid var(--line);background:#211832;color:var(--text);padding:10px 14px;border-radius:999px}.progressbox{background:#211832;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:22px}.progressline{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:14px;margin-bottom:9px}.track{height:9px;border-radius:20px;background:#443352;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .35s ease}.roadmap{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.dot{font-size:12px;border:1px solid var(--line);color:var(--muted);padding:6px 9px;border-radius:20px}.dot.done{background:#183a30;border-color:#4c9a77;color:#b9ffda}.dot.current{border-color:var(--pink);color:var(--pink2)}.card{background:linear-gradient(145deg,rgba(42,29,67,.97),rgba(25,18,44,.97));border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,38px);box-shadow:0 18px 55px #0004}.hero{text-align:center;min-height:490px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle,#ff75b82b 0,transparent 50%);animation:glow 5s ease-in-out infinite alternate}.hero>*{position:relative}.eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,8vw,76px);line-height:1.02;margin:18px 0 12px;letter-spacing:2px}.hero h1 span{color:var(--pink)}.tagline{font-size:clamp(19px,3vw,26px);font-weight:700;color:var(--pink2);margin:8px 0 16px}.sub{color:var(--muted);line-height:1.7;max-width:650px}.btn{border:0;border-radius:13px;padding:13px 20px;font-weight:800;background:linear-gradient(100deg,var(--pink),#ff9fbe);color:#28152c;box-shadow:0 7px 22px #ff75b833}.btn:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}.btn.secondary{background:#35264d;color:var(--text);border:1px solid var(--line);box-shadow:none}.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.center{justify-content:center}.sectionhead{display:flex;align-items:center;gap:12px;margin-bottom:16px}.num{width:42px;height:42px;display:grid;place-items:center;background:#56304e;color:#ffd4e9;border-radius:13px;font-weight:900}.sectionhead h2{margin:0;font-size:clamp(24px,4vw,34px)}.lead{font-size:18px;line-height:1.7;color:#f7eaf5}.muted{color:var(--muted);line-height:1.7}.thought{margin:22px 0;padding:17px 20px;border-left:4px solid var(--gold);background:#ffffff0a;border-radius:0 14px 14px 0;color:#ffe3b1;font-style:italic;font-size:18px}.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}.mini{background:#ffffff08;border:1px solid var(--line);padding:17px;border-radius:16px}.mini strong{display:block;color:var(--pink2);font-size:21px;margin-bottom:6px}.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0}.year{border:1px solid var(--line);background:#ffffff08;border-radius:16px;padding:18px}.year b{font-size:28px;color:var(--gold);display:block;margin-bottom:8px}.question{font-size:21px;line-height:1.45;font-weight:800;margin:16px 0}.options{display:grid;gap:10px}.option{width:100%;text-align:left;border:1px solid var(--line);border-radius:13px;padding:14px 16px;background:#ffffff08;color:var(--text);transition:.2s}.option:hover:not(:disabled){border-color:var(--pink);background:#ff75b814}.option:disabled{cursor:default;opacity:.85}.option.correct{border-color:#65d99a;background:#1a503a}.option.wrong{border-color:#ff8b9b;background:#572d3d}.feedback{margin-top:15px;padding:16px;border-radius:14px;background:#ffffff0a;border:1px solid var(--line);line-height:1.6}.feedback.good{border-color:#65d99a}.feedback.bad{border-color:#ff8b9b}.explain{color:#d8ffe8;margin-top:7px}.case{padding:18px;background:#ffffff08;border:1px solid var(--line);border-radius:16px;margin:13px 0}.case h3{margin:0 0 8px;color:var(--pink2)}.case p{line-height:1.65;color:var(--muted)}.checkline{display:flex;align-items:flex-start;gap:12px;background:#15372f;border:1px solid #367b5e;padding:16px;border-radius:14px;margin-top:24px;line-height:1.5}.checkline input{width:21px;height:21px;accent-color:#62d899;flex:none;margin-top:1px}.hint{font-size:13px;color:var(--muted);margin-top:9px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}.nav .btn{min-width:145px}.pledge{font-size:19px;line-height:2;text-align:center;background:#ffffff09;border:1px solid var(--line);border-radius:18px;padding:22px}.cert{text-align:center;border:2px solid var(--gold);border-radius:18px;padding:28px;background:linear-gradient(145deg,#36254b,#211832)}.cert h2{color:var(--gold);font-size:clamp(27px,5vw,42px);margin:10px}.cert .name{font-size:26px;color:var(--pink2);font-weight:800;margin:18px 0}.petal{position:fixed;top:-30px;z-index:4;pointer-events:none;font-size:20px;animation:fall linear forwards;opacity:.8}@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}@keyframes glow{to{transform:scale(1.3);opacity:.55}}.hidden{display:none!important}.smallprint{font-size:12px;color:#a99ab9;margin-top:24px;text-align:center}.stepcounter{color:var(--muted);font-size:13px}
+@media(max-width:600px){.wrap{width:94%;padding-top:14px}.top{align-items:flex-start}.hero{min-height:440px}.nav .btn{min-width:0;flex:1}.nav{align-items:stretch}.roadmap{gap:5px}.dot{font-size:11px;padding:5px 7px}}
+@media print{body{background:white;color:#222}.wrap{width:100%;padding:0}.top,.progressbox,.btnrow,.smallprint,.sound{display:none!important}.card,.cert{box-shadow:none;background:white;color:#222;border:2px solid #777}.cert p{color:#333}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">✦ SAVE HER</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="sound" id="soundToggle" type="button" aria-pressed="false">🔊 Music: On</button><button class="sound" id="voiceToggle" type="button" aria-pressed="true">🗣️ Voice: On</button></div>
+  </header>
+
+  <section class="progressbox hidden" id="progressBox" aria-label="Journey progress">
+    <div class="progressline"><span>YOUR AWARENESS JOURNEY</span><strong id="progressText">0 / 5 steps</strong></div>
+    <div class="track"><div class="fill" id="progressFill"></div></div>
+    <div class="roadmap" id="roadmap"></div>
+  </section>
+
+  <main>
+    <section class="card hero" id="welcome">
+      <div class="eyebrow">AWARENESS • RESPECT • EQUALITY</div>
+      <h1>SAVE <span>HER</span></h1>
+      <div class="tagline">Save a Girl, Save the Future.</div>
+      <p class="sub">Every girl deserves dignity, equal opportunity and the chance to build her own future. Begin this short interactive awareness journey.</p>
+      <div class="thought">“A brighter future begins when every child is valued.”</div>
+      <button class="btn" id="startBtn" type="button">START EXPERIENCE 🔊</button>
+      <p class="hint">Tap Start to begin. Sound is activated after your tap; you can mute it anytime.</p>
+    </section>
+
+    <section class="card hidden" id="step1">
+      <div class="sectionhead"><div class="num">01</div><h2>Quick Overview</h2></div>
+      <p class="lead">Female foeticide means the sex-selective termination of a pregnancy because the foetus is female.</p>
+      <p class="muted">It is connected with gender discrimination and the unequal value placed on girls and boys. Every child deserves equal respect, care and opportunity.</p>
+      <div class="mini-grid">
+        <div class="mini"><strong>Respect</strong><span class="muted">Value every child equally.</span></div>
+        <div class="mini"><strong>Equality</strong><span class="muted">Give girls and boys equal chances.</span></div>
+        <div class="mini"><strong>Awareness</strong><span class="muted">Challenge discrimination and harmful beliefs.</span></div>
+      </div>
+      <div class="thought">“A daughter is not less valuable than a son.”</div>
+      <label class="checkline"><input type="checkbox" class="completeCheck" data-step="1"><span><strong>Yes, I have completed this step.</strong><br><span class="hint">Tick this box to unlock the next step.</span></span></label>
+      <div class="nav"><span class="stepcounter">Step 1 of 5</span><button class="btn nextStep" data-next="2" disabled>Next Step →</button></div>
+    </section>
+
+    <section class="card hidden" id="step2">
+      <div class="sectionhead"><div class="num">02</div><h2>Know the Timeline</h2></div>
+      <p class="muted">A quick look at three important milestones related to the law in India.</p>
+      <div class="timeline">
+        <div class="year"><b>1994</b><strong>Act enacted</strong><p class="muted">The Pre-Natal Diagnostic Techniques (Regulation and Prevention of Misuse) Act was enacted.</p></div>
+        <div class="year"><b>1996</b><strong>Act came into force</strong><p class="muted">The Act came into effect on 1 January 1996.</p></div>
+        <div class="year"><b>2003</b><strong>Amendment</strong><p class="muted">The law was amended and its scope was expanded; it became known as the PCPNDT Act.</p></div>
+      </div>
+      <div class="thought">“Laws matter. Awareness and responsible action matter too.”</div>
+      <label class="checkline"><input type="checkbox" class="completeCheck" data-step="2"><span><strong>Yes, I have completed this step.</strong><br><span class="hint">Tick this box to unlock the quiz.</span></span></label>
+      <div class="nav"><span class="stepcounter">Step 2 of 5</span><button class="btn nextStep" data-next="3" disabled>Next Step →</button></div>
+    </section>
+
+    <section class="card hidden" id="step3">
+      <div class="sectionhead"><div class="num">03</div><h2>Knowledge Check</h2></div>
+      <p class="muted">Answer all five questions. A wrong answer keeps you on the same question. Choose the correct answer to see a short explanation and continue.</p>
+      <div class="progressline"><span id="quizCount">Question 1 of 5</span><span id="quizScore">Correct: 0</span></div>
+      <div class="track"><div class="fill" id="quizFill" style="width:20%"></div></div>
+      <div class="question" id="questionText"></div>
+      <div class="options" id="options"></div>
+      <div class="feedback hidden" id="feedback" aria-live="polite"></div>
+      <div class="nav"><span class="stepcounter" id="quizStatus">Select one answer.</span><button class="btn" id="nextQuestion" disabled>Next Question →</button></div>
+      <div class="hidden" id="quizDone">
+        <div class="thought">“Knowledge is useful when it inspires fair and respectful choices.”</div>
+        <label class="checkline"><input type="checkbox" class="completeCheck" data-step="3"><span><strong>Yes, I have completed this step.</strong><br><span class="hint">All five questions completed. Tick to unlock the case scenarios.</span></span></label>
+        <div class="nav"><span class="stepcounter">Step 3 of 5</span><button class="btn nextStep" data-next="4" disabled>Next Step →</button></div>
+      </div>
+    </section>
+
+    <section class="card hidden" id="step4">
+      <div class="sectionhead"><div class="num">04</div><h2>Think About These Situations</h2></div>
+      <p class="muted">Read each short fictional situation. Think about how respect, equality and support can make a difference.</p>
+      <div class="case"><h3>Situation 1</h3><p>A family celebrates the birth of a son but treats the birth of a daughter as less important. What message does this send?</p><p><strong>Think:</strong> Every child should be welcomed and valued equally.</p></div>
+      <div class="case"><h3>Situation 2</h3><p>A student hears someone say that educating boys is more important than educating girls. How could the student respond respectfully?</p><p><strong>Think:</strong> Education is a right and an opportunity for every child.</p></div>
+      <div class="case"><h3>Situation 3</h3><p>A community member shares misleading information about the law. Where should people look for reliable guidance?</p><p><strong>Think:</strong> Use official government information and consult appropriate authorities.</p></div>
+      <div class="thought">“Equality grows when we question unfair beliefs.”</div>
+      <label class="checkline"><input type="checkbox" class="completeCheck" data-step="4"><span><strong>Yes, I have completed this step.</strong><br><span class="hint">Tick after reading all three situations.</span></span></label>
+      <div class="nav"><span class="stepcounter">Step 4 of 5</span><button class="btn nextStep" data-next="5" disabled>Next Step →</button></div>
+    </section>
+
+    <section class="card hidden" id="step5">
+      <div class="sectionhead"><div class="num">05</div><h2>हमारा संकल्प</h2></div>
+      <p class="muted">आइए, समानता और सम्मान के लिए मिलकर एक छोटा-सा संकल्प लें।</p>
+      <div class="pledge">“मैं संकल्प लेता/लेती हूँ कि बालिकाओं और बालकों को समान अधिकार, सम्मान और अवसर देने का समर्थन करूँगा/करूँगी। मैं कन्या भ्रूण हत्या का विरोध करूँगा/करूँगी और समाज में बेटी के सम्मान एवं सुरक्षा के प्रति जागरूकता फैलाऊँगा/फैलाऊँगी।”</div>
+      <div class="thought">“हर बेटी को आगे बढ़ने का अवसर मिले — यही सच्ची समानता है।”</div>
+      <label class="checkline"><input type="checkbox" id="pledgeCheck"><span><strong>मैं इस संकल्प का समर्थन करता/करती हूँ।</strong><br><span class="hint">Tick to complete your awareness journey and unlock the certificate.</span></span></label>
+      <div class="nav"><span class="stepcounter">Step 5 of 5</span><button class="btn" id="finishBtn" disabled>Complete Journey →</button></div>
+    </section>
+
+    <section class="card hidden" id="certificate">
+      <div class="cert">
+        <div class="eyebrow">✦ AWARENESS JOURNEY COMPLETED ✦</div>
+        <h2>Congratulations!</h2>
+        <p class="lead">You have completed the</p>
+        <h2>SAVE HER</h2>
+        <div class="tagline">Save a Girl, Save the Future.</div>
+        <div class="name">Proud Supporter of Equality</div>
+        <p class="muted">Thank you for taking a step towards awareness, dignity and equal opportunity for every child.</p>
+        <p style="color:#ffd98b;font-weight:bold">Every girl matters. Every future matters.</p>
+      </div>
+      <div class="thought">“A better future begins when every girl gets a chance.”</div>
+      <div class="btnrow center"><button class="btn" id="printBtn">Print Certificate</button><button class="btn secondary" id="restartBtn">Restart Journey</button></div>
+    </section>
+  </main>
+  <p class="smallprint">Educational awareness activity • Classroom use • SAVE HER</p>
+</div>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const stepNames=["Overview","Timeline","Quiz","Scenarios","Pledge"];
+let currentStep=0,quizIndex=0,quizScore=0,quizPassed=false,soundOn=true,audioCtx=null,musicNodes=[];
+let voiceOn=true, selectedHindiVoice=null;
+
+function chooseHindiVoice(){
+  if(!("speechSynthesis" in window))return;
+  const voices=window.speechSynthesis.getVoices()||[];
+  const hindi=voices.filter(v=>/^hi([-_]|$)/i.test(v.lang)||/hindi/i.test(v.name));
+  // Prefer voices commonly labelled as female; otherwise use the best available Hindi voice.
+  selectedHindiVoice=hindi.find(v=>/female|woman|heera|kalpana|swara|aditi|lekha|priya/i.test(v.name))
+    ||hindi[0]
+    ||voices.find(v=>/female|woman/i.test(v.name))
+    ||null;
+}
+if("speechSynthesis" in window){
+  chooseHindiVoice();
+  window.speechSynthesis.onvoiceschanged=chooseHindiVoice;
+}
+function speakHindi(message, mood="normal"){
+  if(!voiceOn||!("speechSynthesis" in window))return;
+  try{
+    window.speechSynthesis.cancel();
+    const utterance=new SpeechSynthesisUtterance(message);
+    utterance.lang="hi-IN";
+    utterance.rate=mood==="excited"?1.08:(mood==="playful"?1.02:.94);
+    utterance.pitch=mood==="playful"?1.22:(mood==="excited"?1.16:1.08);
+    utterance.volume=1;
+    if(!selectedHindiVoice)chooseHindiVoice();
+    if(selectedHindiVoice)utterance.voice=selectedHindiVoice;
+    window.speechSynthesis.speak(utterance);
+  }catch(e){/* Voice is optional; the activity remains usable without it. */}
+}
+const quiz=[
+ {q:"In which year was the original Pre-Natal Diagnostic Techniques Act enacted in India?",o:["1991","1994","1996","2003"],a:1,e:"The original Act was enacted in 1994. It later came into force on 1 January 1996."},
+ {q:"On which date did the original Act come into force?",o:["1 January 1996","15 August 1994","26 January 2003","1 January 2004"],a:0,e:"The Act came into force on 1 January 1996."},
+ {q:"In which year was the law amended and expanded to cover pre-conception techniques?",o:["1994","1996","2001","2003"],a:3,e:"The law was amended in 2003 and became known as the Pre-Conception and Pre-Natal Diagnostic Techniques (Prohibition of Sex Selection) Act."},
+ {q:"What is the main purpose of the PCPNDT Act?",o:["To select a baby's sex","To regulate diagnostic techniques and prevent sex selection","To decide family size","To limit girls' education"],a:1,e:"The Act regulates the use of pre-conception and pre-natal diagnostic techniques and prohibits sex selection and misuse for sex determination."},
+ {q:"Which statement supports gender equality?",o:["Only boys need education","Girls should have fewer opportunities","Every child deserves equal dignity and opportunity","A child's value depends on their gender"],a:2,e:"Every child deserves equal dignity, care, education and opportunities, regardless of gender."}
+];
+function startAudio(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  if(!musicNodes.length){
+   const master=audioCtx.createGain();master.gain.value=.035;master.connect(audioCtx.destination);
+   const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];let i=0;
+   function playNote(){
+    if(!soundOn||!audioCtx)return;
+    const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+    osc.type="sine";osc.frequency.value=notes[i++%notes.length];
+    gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(.25,audioCtx.currentTime+.12);
+    gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+1.05);
+    osc.connect(gain);gain.connect(master);osc.start();osc.stop(audioCtx.currentTime+1.1);
+   }
+   playNote();const timer=setInterval(playNote,1150);musicNodes.push({stop:()=>clearInterval(timer),master});
+  }
+ }catch(e){/* Audio is optional; the activity remains usable without sound. */}
+}
+function stopAudio(){musicNodes.forEach(n=>{n.stop();try{n.master.disconnect()}catch(e){}});musicNodes=[]}
+function tone(freq,duration,type="sine",volume=.12){
+ if(!soundOn||!audioCtx)return;
+ try{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(volume,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+duration)}catch(e){}
+}
+function correctSound(){tone(660,.13);setTimeout(()=>tone(880,.2),120)}
+function wrongSound(){tone(180,.22,"triangle");setTimeout(()=>tone(145,.25,"triangle"),150)}
+function celebrate(){[523,659,784,1046].forEach((n,i)=>setTimeout(()=>tone(n,.35),i*130));petals()}
+function petals(){for(let i=0;i<18;i++){const p=document.createElement("div");p.className="petal";p.textContent=["🌸","✿","💮"][i%3];p.style.left=Math.random()*100+"vw";p.style.animationDuration=(4+Math.random()*4)+"s";p.style.fontSize=(14+Math.random()*15)+"px";document.body.appendChild(p);setTimeout(()=>p.remove(),8500)}}
+function save(){try{localStorage.setItem("saveHerProgress",JSON.stringify({currentStep,quizIndex,quizScore,quizPassed,completed:[...document.querySelectorAll(".completeCheck:checked")].map(x=>x.dataset.step),pledge:$("pledgeCheck").checked}))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem("saveHerProgress")||"null");if(!d)return;currentStep=Math.min(5,Math.max(0,d.currentStep||0));quizIndex=Math.min(5,Math.max(0,d.quizIndex||0));quizScore=d.quizScore||0;quizPassed=!!d.quizPassed;(d.completed||[]).forEach(n=>{const el=document.querySelector('.completeCheck[data-step="'+n+'"]');if(el)el.checked=true});$("pledgeCheck").checked=!!d.pledge}catch(e){}}
+function updateProgress(){
+ const completed=[1,2,3,4,5].filter(n=>{if(n===5)return $("pledgeCheck").checked;const c=document.querySelector('.completeCheck[data-step="'+n+'"]');return c&&c.checked}).length;
+ $("progressText").textContent=completed+" / 5 steps";$("progressFill").style.width=(completed/5*100)+"%";
+ $("roadmap").innerHTML=stepNames.map((n,i)=>{const done=i===4?$("pledgeCheck").checked:document.querySelector('.completeCheck[data-step="'+(i+1)+'"]').checked;return '<span class="dot '+(done?'done':(i===currentStep?'current':''))+'">'+(done?'✓ ':'')+n+'</span>'}).join("");
+}
+function showStep(n){
+ currentStep=n;
+ ["welcome","step1","step2","step3","step4","step5","certificate"].forEach((id,i)=>$(id).classList.toggle("hidden",i!==n));
+ $("progressBox").classList.toggle("hidden",n===0||n===6);
+ updateProgress();save();window.scrollTo({top:0,behavior:"smooth"});
+}
+function renderQuiz(){
+ const q=quiz[quizIndex];$("quizCount").textContent="Question "+(quizIndex+1)+" of 5";$("quizScore").textContent="Correct: "+quizScore;$("quizFill").style.width=((quizIndex+1)/5*100)+"%";$("questionText").textContent=q.q;$("feedback").classList.add("hidden");$("feedback").className="feedback hidden";$("nextQuestion").disabled=true;$("nextQuestion").textContent=quizIndex===4?"Finish Quiz →":"Next Question →";$("quizStatus").textContent="Select one answer.";
+ $("options").innerHTML="";
+ q.o.forEach((choice,i)=>{const b=document.createElement("button");b.className="option";b.type="button";b.textContent=String.fromCharCode(65+i)+". "+choice;b.addEventListener("click",()=>chooseAnswer(i));$("options").appendChild(b)});
+}
+function chooseAnswer(index){
+ const q=quiz[quizIndex],buttons=[...$("options").children];
+ if(buttons.some(b=>b.dataset.solved==="1")||buttons[index].disabled)return;
+ const f=$("feedback");
+ if(index===q.a){
+  buttons.forEach(b=>b.disabled=true);
+  buttons[index].classList.remove("wrong");buttons[index].classList.add("correct");buttons[index].dataset.solved="1";
+  quizScore++;$("quizScore").textContent="Correct: "+quizScore;
+  f.className="feedback good";f.innerHTML='<strong>Wah! Kya baat hai! 🎉</strong><div class="explain">'+q.e+'</div>';
+  $("quizStatus").textContent="Correct answer!";$("nextQuestion").disabled=false;correctSound();speakHindi("वाह! क्या बात है! बिल्कुल सही जवाब!", "excited");
+ }else{
+  buttons[index].disabled=true;buttons[index].classList.add("wrong");
+  f.className="feedback bad";f.innerHTML='<strong>Arre professor sahab, ek baar phir sochiye! 😜</strong><div class="explain">Try again. The question will stay here until you choose the correct answer.</div>';
+  $("quizStatus").textContent="Try this question again.";wrongSound();speakHindi("अरे प्रोफेसर साहब, एक बार फिर सोचिए!", "playful");
+ }
+ save();
+}
+$("startBtn").addEventListener("click",()=>{startAudio();showStep(1)});
+$("soundToggle").addEventListener("click",()=>{soundOn=!soundOn;$("soundToggle").textContent=soundOn?"🔊 Music: On":"🔇 Music: Off";$("soundToggle").setAttribute("aria-pressed",String(!soundOn));if(soundOn)startAudio();else stopAudio()});
+$("voiceToggle").addEventListener("click",()=>{voiceOn=!voiceOn;$("voiceToggle").textContent=voiceOn?"🗣️ Voice: On":"🔇 Voice: Off";$("voiceToggle").setAttribute("aria-pressed",String(voiceOn));if(!voiceOn&&"speechSynthesis" in window)window.speechSynthesis.cancel();});
+document.querySelectorAll(".completeCheck").forEach(c=>c.addEventListener("change",()=>{const n=Number(c.dataset.step);document.querySelector('.nextStep[data-next="'+(n+1)+'"]').disabled=!c.checked;updateProgress();save()}));
+document.querySelectorAll(".nextStep").forEach(b=>b.addEventListener("click",()=>{const target=Number(b.dataset.next),prev=target-1;if(prev===3&&!quizPassed)return;if(prev!==3){const c=document.querySelector('.completeCheck[data-step="'+prev+'"]');if(!c||!c.checked)return}showStep(target);if(target===3)renderQuiz()}));
+$("nextQuestion").addEventListener("click",()=>{if($("nextQuestion").disabled)return;if(quizIndex<4){quizIndex++;renderQuiz();save()}else{quizPassed=true;$("quizDone").classList.remove("hidden");$("questionText").textContent="Quiz completed!";$("options").innerHTML="";$("feedback").className="feedback good";$("feedback").innerHTML="<strong>Quiz complete! 🎉</strong><div class='explain'>Your score: "+quizScore+" out of 5. Thank you for taking part.</div>";$("nextQuestion").classList.add("hidden");$("quizStatus").textContent="All five questions completed.";speakHindi("शाबाश! आपने सारे सवाल पूरे कर लिए।", "excited");save()}});
+$("pledgeCheck").addEventListener("change",()=>{$("finishBtn").disabled=!$("pledgeCheck").checked;updateProgress();save();if($("pledgeCheck").checked)speakHindi("बहुत अच्छा! आपका संकल्प सराहनीय है।", "normal")});
+$("finishBtn").addEventListener("click",()=>{if(!$("pledgeCheck").checked)return;showStep(6);celebrate();speakHindi("बधाई हो! आपने SAVE HER की जागरूकता यात्रा पूरी कर ली है। हर बेटी अनमोल है।", "excited");save()});
+$("printBtn").addEventListener("click",()=>window.print());
+$("restartBtn").addEventListener("click",()=>{if(!confirm("Restart the awareness journey from the beginning? This will clear saved progress."))return;try{localStorage.removeItem("saveHerProgress")}catch(e){}currentStep=0;quizIndex=0;quizScore=0;quizPassed=false;document.querySelectorAll(".completeCheck").forEach(c=>c.checked=false);$("pledgeCheck").checked=false;$("finishBtn").disabled=true;$("quizDone").classList.add("hidden");$("nextQuestion").classList.remove("hidden");$("nextQuestion").disabled=true;showStep(0)});
+load();
+document.querySelectorAll(".completeCheck").forEach(c=>{const n=Number(c.dataset.step);const next=document.querySelector('.nextStep[data-next="'+(n+1)+'"]');if(next)next.disabled=!c.checked});
+$("finishBtn").disabled=!$("pledgeCheck").checked;
+if(currentStep>0){
+ // Reopen the saved step only when all earlier steps have been confirmed.
+ let unlocked=0;
+ while(unlocked<4&&document.querySelector('.completeCheck[data-step="'+(unlocked+1)+'"]').checked)unlocked++;
+ if($("pledgeCheck").checked)unlocked=5;
+ if(currentStep<6&&currentStep>unlocked+1)currentStep=unlocked+1;
+ showStep(currentStep);
+ if(currentStep===3){
+  renderQuiz();
+  if(quizPassed){
+   $("quizDone").classList.remove("hidden");$("questionText").textContent="Quiz completed!";$("options").innerHTML="";
+   $("feedback").className="feedback good";$("feedback").innerHTML="<strong>Quiz complete! 🎉</strong><div class='explain'>Your score: "+quizScore+" out of 5. Thank you for taking part.</div>";
+   $("nextQuestion").classList.add("hidden");$("quizStatus").textContent="All five questions completed.";
+  }
+ }
+}
+})();
+</script>
+</body>
+</html>
